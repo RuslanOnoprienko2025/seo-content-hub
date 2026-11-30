@@ -42,7 +42,7 @@ These travel agent email signature examples use fictional names and businesses. 
 ### Independent advisor collecting new enquiries
 
 ```
-**Claire Morgan**
+Claire Morgan
 Independent Travel Advisor
 Claire Morgan Travel
 Phone: +1 (512) 555-0146
@@ -55,7 +55,7 @@ Claire’s enquiry page gathers the information she needs to begin planning. It 
 ### Consultant offering planning calls
 
 ```
-**Daniel Reed**
+Daniel Reed
 Travel Consultant
 Juniper Journeys
 Phone: +1 (312) 555-0163
@@ -68,7 +68,7 @@ Daniel discusses preferences and planning requirements in an introductory call. 
 ### Cruise specialist
 
 ```
-**Sophie Bennett**
+Sophie Bennett
 Cruise Travel Advisor
 Harbourline Travel
 Phone: +1 (206) 555-0185
@@ -81,7 +81,7 @@ Sophie regularly answers questions about cruise planning. The specialist page ex
 ### Agency employee handling existing bookings
 
 ```
-**Marcus Ellis**
+Marcus Ellis
 Client Services Manager
 Northbound Travel
 Phone: +1 (303) 555-0172
@@ -95,7 +95,7 @@ Marcus handles questions about confirmed trips. His support page is more useful 
 
 This travel agent email signature template can be adapted for an independent business or an agency employee:
 
-**[Full name]**\
+[Full name]\
 [Professional title or travel specialty]\
 [Business or agency name]\
 Phone: [direct work or agency number]\
