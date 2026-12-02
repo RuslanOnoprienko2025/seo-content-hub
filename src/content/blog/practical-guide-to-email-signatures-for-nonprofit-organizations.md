@@ -1,5 +1,5 @@
 ---
-title: Practical Guide to Email Signatures for Nonprofit Organizations
+title: A Practical Guide to Email Signatures for Nonprofit Organizations
 date: 2026-12-02T11:22:00.000+02:00
 layout: ../../layouts/Guide.astro
 image: /images/nonprofit-email-signature.webp
