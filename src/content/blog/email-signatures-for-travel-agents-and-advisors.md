@@ -37,7 +37,7 @@ A specialist page works well when most conversations concern a particular servic
 
 ## Travel agent email signature examples
 
-These travel agent email signature examples use fictional names and businesses. Each shows a different reason for choosing the final link.
+These travel agent email signature examples feature different names and businesses. Each shows a different reason for choosing the final link.
 
 ### Independent advisor collecting new enquiries
 
