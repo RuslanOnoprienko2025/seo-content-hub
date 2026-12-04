@@ -38,7 +38,7 @@ A chiropractic email signature does not need every destination at once. Choose t
 
 ## Chiropractor email signature examples
 
-These chiropractor email signature examples use fictional people and practices. Each follows a simple text layout, with contact details and a final link chosen for a different situation.
+These chiropractor email signature examples feature different people and practices. Each follows a simple text layout, with contact details and a final link chosen for a different situation.
 
 ### Chiropractor in a solo practice
 
