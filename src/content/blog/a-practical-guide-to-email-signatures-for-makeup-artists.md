@@ -30,7 +30,7 @@ A professional makeup artist email signature does not need all three links. Choo
 
 ## Makeup artist email signature examples
 
-These makeup artist email signature examples use fictional names and businesses. Each follows a simple text layout, with a different destination on the final line.
+These makeup artist email signature examples feature different names and businesses. Each follows a simple text-based HTML layout, with a different destination on the final line.
 
 ### Bridal makeup artist
 
