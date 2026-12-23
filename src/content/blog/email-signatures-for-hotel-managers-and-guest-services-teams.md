@@ -4,7 +4,7 @@ date: 2026-12-10T10:44:00.000+02:00
 layout: ../../layouts/Guide.astro
 image: /images/hotel-email-signature.webp
 show_image: true
-seo_title: "Hotel Email Signature: Examples and Templates for Hotel Staff"
+seo_title: "Hotel Email Signature: Professional Templates and Examples"
 description: Explore hotel email signature examples for managers, reception, and
   reservations staff. Find a practical template with contacts and links suited
   to each role.
