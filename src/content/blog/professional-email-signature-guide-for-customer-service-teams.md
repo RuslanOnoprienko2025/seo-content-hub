@@ -4,7 +4,7 @@ date: 2026-09-02T01:56:00.000+03:00
 layout: ../../layouts/Guide.astro
 image: /images/customer-service-email-signature.webp
 show_image: true
-seo_title: "Customer Service Email Signature: Examples & Best Practices"
+seo_title: "Customer Service Email Signature: What to Include, With Examples"
 description: Customer service email signature examples for support agents and
   teams. Covers what to include, key differences from standard signatures, and
   formatting tips.
