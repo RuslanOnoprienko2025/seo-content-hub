@@ -4,7 +4,7 @@ date: 2026-11-27T12:29:00.000+02:00
 layout: ../../layouts/Guide.astro
 image: /images/cleaning-service-email-signature.webp
 show_image: true
-seo_title: "Cleaning Service Email Signature: Examples and Template"
+seo_title: "Cleaning Service Email Signature: Examples You Can Copy"
 description: See email signature examples for independent house cleaners,
   commercial cleaning companies, and scheduling teams. Learn which contact
   details fit each role.
